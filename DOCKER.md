@@ -72,15 +72,20 @@ Adapt COM port in default serial port.
 
 `make menu_config` 
 
+[[images/serial_flasher.png | height = 200px]]
 
-`make all`
+[[images/menuconfig.png | height = 200px]]
 
-`make flash`
 
-`make monitor`
+`make all` # compiles the code
+
+`make flash` # flash binary file in esp8266
+
+`make monitor` #Display log file of running code in esp8266
 
 To exit monitor type = ctrl + }
-If “make monitor”serial doesn't work go to make menuconfig and go to:
-Component config->Common ESP-related->Uart console baud rate setup 115200
+
+If “make monitor”serial doesn't work go to make **menuconfig** and go to:
+Component config->Common ESP-related->Uart console baud rate setup **115200**
 Setup serial terminal make monitor
 
