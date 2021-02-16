@@ -89,3 +89,10 @@ If “make monitor”serial doesn't work go to make **menuconfig** and go to:
 Component config->Common ESP-related->Uart console baud rate setup **115200**
 Setup serial terminal make monitor
 
+### 6. Edit Code
+
+You could open VS CODE and edit folder and sources files.
+
+For Windows there is a way to access WSL folders. 
+
+To see the docker terminal inside your vscode run the following command
