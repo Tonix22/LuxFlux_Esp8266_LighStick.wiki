@@ -57,7 +57,7 @@ Let's give permission to serial port in linux
 Then proceed to run the docker image
 #### Windows
 
-`sudo docker run -it --mount src="$(pwd)",target=/home/esp/LuxFlux_Esp8266_LighStick,type=bind tonix22/esp8266-idf`
+`sudo docker run -it --mount src="$(pwd)",target=/home/esp/LuxFlux_Esp8266_LighStick,type=bind --device=/dev/ttySX tonix22/esp8266-idf`
 
 #### Linux
 
