@@ -34,6 +34,9 @@ Clone the repository in your custom folder
 
 ### 4.Run the container
 
+**CHECK** Docker is running, to run docker copy the following command.
+`sudo service docker start`
+
 Let's give permission to serial port in linux
 * if your are on windows
 
