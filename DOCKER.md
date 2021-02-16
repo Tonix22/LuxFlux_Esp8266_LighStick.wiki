@@ -96,3 +96,7 @@ You could open VS CODE and edit folder and sources files.
 For Windows there is a way to access WSL folders. 
 
 To see the docker terminal inside your vscode run the following command
+
+`sudo docker ps` # get the docker container id
+
+`sudo docker exec -it [container-id] bash`
