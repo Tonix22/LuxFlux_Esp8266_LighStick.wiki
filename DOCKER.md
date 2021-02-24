@@ -8,7 +8,7 @@ If you are on windows, open Linux WSL as admin. [InstallWSL](https://www.youtube
 ```
 sudo apt-get update 
 
-sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common
+sudo apt-get install libltdl7 apt-transport-https ca-certificates curl gnupg-agent software-properties-common
 
 curl -O https://download.docker.com/linux/ubuntu/dists/xenial/pool/stable/amd64/docker-ce_18.03.1~ce-0~ubuntu_amd64.deb
 
