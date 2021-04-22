@@ -1,1 +1,1 @@
-[[images/HelloWorld.png | height = 500px]]
+[[images/HelloWorld.png | height = 100px]]
