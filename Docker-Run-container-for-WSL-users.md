@@ -6,6 +6,8 @@ This page will help to simplify work on windows users.
 
 * [Script](http://raw.githubusercontent.com/wiki/Tonix22/LuxFlux_Esp8266_LighStick/scripts/WSL_Docker.sh)
 
+If the script only show source, copy script in a text editor. In some browsers download is not supported.
+
 
 Note: to go home directory only type **cd** in WSL terminal.
 ```
