@@ -4,7 +4,7 @@ This page will help to simplify work on windows users.
 
 1. Download this script in the home directory. 
 
-* [WSL_Docker.sh](scripts/WSL_Docker.sh)
+<a href="scripts/WSL_Docker.sh" download>WSL_Docker.sh</a>
 
 Note: to go home directory only type **cd** in WSL terminal.
 ```
