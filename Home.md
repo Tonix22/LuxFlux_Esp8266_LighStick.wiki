@@ -1,1 +1,24 @@
-Welcome to the LuxFlux_Esp8266_LighStick wiki!
+# Welcome to the LuxFlux_Esp8266_LighStick wiki!
+
+## Table of contents
+
+#### GENERAL DESCRIPTION
+
+#### HANDS ON
+
+1. [Docker Image for ESP8266 ](https://github.com/Tonix22/LuxFlux_Esp8266_LighStick/wiki/DOCKER)
+2. [Docker Run container for WSL users](https://github.com/Tonix22/LuxFlux_Esp8266_LighStick/wiki/Docker-Run-container-for-WSL-users)
+
+#### IMU
+
+1. [IMU](https://github.com/Tonix22/LuxFlux_Esp8266_LighStick/wiki/IMU)
+
+#### SYNC FEATURE
+
+#### FOTA
+
+#### ANDROID APP
+1. [ANDORID](https://github.com/Tonix22/LuxFlux_Esp8266_LighStick/wiki/Andorid-Code-notes)
+
+#### HARDWARE DESING
+
