@@ -2,9 +2,10 @@
 
 This page will help to simplify work on windows users.
 
-1. Download this script in the home directory. 
+1. Download this script in the home directory.
 
-<a id="raw-url" href="https://raw.githubusercontent.com/wiki/Tonix22/LuxFlux_Esp8266_LighStick/scripts/WSL_Docker.sh">WSL_Docker.sh</a>
+* [Script](http://raw.githubusercontent.com/wiki/Tonix22/LuxFlux_Esp8266_LighStick/scripts/WSL_Docker.sh)
+
 
 Note: to go home directory only type **cd** in WSL terminal.
 ```
