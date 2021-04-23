@@ -22,3 +22,6 @@
 
 #### HARDWARE DESING
 
+#### EXTRAS
+1. [GeneralWorflowMemory](https://github.com/Tonix22/LuxFlux_Esp8266_LighStick/wiki/GeneralWorflowMemory)
+
