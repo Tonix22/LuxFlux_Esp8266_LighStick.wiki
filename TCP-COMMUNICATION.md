@@ -1,1 +1,8 @@
-.
+[[images/diagram1.jpg | height = 200px]]
+[[images/diagram2.jpg | height = 200px]]
+[[images/diagram3.jpg | height = 200px]]
+[[images/code1.png | height = 200px]]
+[[images/code2.png | height = 200px]]
+[[images/code3.png | height = 200px]]
+[[images/ledchunkexample.png | height = 200px]]
+[[images/ledstrip.png | height = 200px]]
