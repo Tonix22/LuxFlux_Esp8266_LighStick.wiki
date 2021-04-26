@@ -31,6 +31,11 @@ However, the structure above can consume a lot of memory and it is easy to make 
   [[images/ledchunkexample.png | height = 70px]]
 </p>
 
+## SERVER-CLIENT COMMUNICATION
+<p align="center">
+  [[images/diagram_tcpqueue.png | height = 200px]]
+</p>
+
 [[images/diagram1.jpg | height = 200px]]
 
 [[images/diagram2.jpg | height = 200px]]
