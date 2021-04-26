@@ -2,6 +2,8 @@ OVERALL SYNCHRONIZATION OPERATION
 
 1. For the light stick, you are aware that you already have a light pattern, start the synchronization process by pressing the button 4 times until you see the same flashing blue light pattern.
 
+[[images/insertimage.png | height = 100px]]
+
 [[images/diagram1.jpg | height = 200px]]
 
 [[images/diagram2.jpg | height = 200px]]
