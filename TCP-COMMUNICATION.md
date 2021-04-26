@@ -33,7 +33,7 @@ However, the structure above can consume a lot of memory and it is easy to make 
 
 ## SERVER-CLIENT COMMUNICATION
 <p align="center">
-  [[images/diagram_tcpqueue.png | height = 200px]]
+  [[images/diagram_tcpqueue.png | height = 700px]]
 </p>
 
 [[images/diagram1.jpg | height = 200px]]
