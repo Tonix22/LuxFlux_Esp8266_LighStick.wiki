@@ -18,13 +18,13 @@
 
 The structure of the chunks works in such a way that you can individually modify each RGB pixel. Pixels can have either individually one color or be in a set of other pixels of the same colour (RGB).  If there are for example 4 pixels red and 4 green, we have two groups, with different RGB. Such a way of expressing the format may be the following:
 <p align="center">
-(255,0,0) , (255,0,0),(255,0,0),(255,0,0),  (0,255,0) (0,255,0) (0,255,0) (0,255,0)
+[[images/chunk1.png | height = 50px]]
 </p>                             
 
 However, the structure above can consume a lot of memory and it is easy to make mistakes, so compression by repeat number is proposed.
 
 <p align="center">
-4(255,0,0) 4(0,255,0)
+[[images/chunk2.png | height = 50px]]
 </p>                             
 
 <p align="center">
