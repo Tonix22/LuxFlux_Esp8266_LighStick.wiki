@@ -37,6 +37,7 @@ sudo docker run hello-world
 Clone the repository in your custom folder
 
 `git clone https://github.com/Tonix22/LuxFlux_Esp8266_LighStick.git`
+`cd LuxFlux_Esp8266_LighStick`
 
 ### 4.Run the container
 
