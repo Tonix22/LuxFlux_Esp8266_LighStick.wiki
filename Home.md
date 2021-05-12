@@ -14,6 +14,7 @@
 1. [IMU](https://github.com/Tonix22/LuxFlux_Esp8266_LighStick/wiki/IMU)
 
 #### SYNC FEATURE
+1. [SYNC with TCP Comunication](https://github.com/Tonix22/LuxFlux_Esp8266_LighStick/wiki/TCP-COMMUNICATION)
 
 #### FOTA
 
