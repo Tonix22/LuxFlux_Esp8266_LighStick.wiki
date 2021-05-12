@@ -66,7 +66,13 @@ These are then sent to the PC simulating a server, and the micro downloads them 
 
 The next step is to move the micro from the client to the server, so that you can synchronize another drumstick that is in client mode, passing in its obtained RGB colour sequence. 
 
-## SERVER-CLIENT COMMUNICATION AND LIGHT QUEUES
+## TCP SERVER-CLIENT COMMUNIATION
+
+<p align="center">
+[[images/server_client_com.png | height = 1000px]]
+</p>
+
+## SERVER-CLIENT AND LIGHT QUEUE COMMUNIATION
 <p align="center">
   [[images/diagram_tcpqueue.png | height = 700px]]
 </p>
