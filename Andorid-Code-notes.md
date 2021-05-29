@@ -4,7 +4,12 @@
 
 
 ### Splash Screen
-https://www.geeksforgeeks.org/how-to-create-a-splash-screen-in-android-using-kotlin/
+[Imagen estatica Lectura Geek for geeks](https://www.geeksforgeeks.org/how-to-create-a-splash-screen-in-android-using-kotlin/)
+
+[Con animación video1](https://www.youtube.com/watch?v=Iajl3LEmqKo)
+
+[Con anumación video2](https://www.youtube.com/watch?v=LHRuHmJs9Lo)
+
 
 ### Socket Server/Client Test
 https://www.tutorialspoint.com/sending-and-receiving-data-with-sockets-in-android
