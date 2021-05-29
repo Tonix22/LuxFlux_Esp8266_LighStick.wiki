@@ -11,7 +11,14 @@
 [Con anumación video2](https://www.youtube.com/watch?v=LHRuHmJs9Lo)
 
 ### WIFI Connect
+[Explicación Corta de como va el configuración](https://stackoverflow.com/questions/18741034/how-to-get-available-wifi-networks-and-display-them-in-a-list-in-android)
+
+[Wifi Scann Android Documenation](https://developer.android.com/guide/topics/connectivity/wifi-scan)
+
 [Tutorial Point Reading](https://www.tutorialspoint.com/how-do-i-connect-to-a-wi-fi-network-on-android-programmatically-using-kotlin)
+
+[Get WiFi Scan Results List With Kotlin](https://stackoverflow.com/questions/49182661/get-wifi-scan-results-list-with-kotlin)
+
 
 ### Socket Server/Client Test
 https://www.tutorialspoint.com/sending-and-receiving-data-with-sockets-in-android
