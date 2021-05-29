@@ -10,6 +10,8 @@
 
 [Con anumación video2](https://www.youtube.com/watch?v=LHRuHmJs9Lo)
 
+### WIFI Connect
+[Tutorial Point Reading](https://www.tutorialspoint.com/how-do-i-connect-to-a-wi-fi-network-on-android-programmatically-using-kotlin)
 
 ### Socket Server/Client Test
 https://www.tutorialspoint.com/sending-and-receiving-data-with-sockets-in-android
