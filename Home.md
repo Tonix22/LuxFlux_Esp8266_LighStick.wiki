@@ -6,7 +6,7 @@
 
 #### HANDS ON
 
-1. [Docker Image for ESP8266 ](https://github.com/Tonix22/LuxFlux_Esp8266_LighStick/wiki/DOCKER)
+1. [Docker Image for ESP8266 ](https://github.com/Tonix22/LuxFlux_Esp8266_LighStick/wiki/DOCKER-Setup)
 2. [Docker Run container for WSL users](https://github.com/Tonix22/LuxFlux_Esp8266_LighStick/wiki/Docker-Run-container-for-WSL-users)
 
 #### IMU
